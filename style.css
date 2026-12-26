@@ -1,0 +1,474 @@
+
+/* =================================
+   1. CONFIGURATION GÉNÉRALE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9EF;
+    color: #3D382F;
+    line-height: 1.6;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =================================
+   2. EN-TÊTE
+================================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #FFFFFF;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    font-size: 28px;
+}
+
+.logo h1,
+.logo h2 {
+    color: #71845D;
+    font-size: 25px;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #3D382F;
+    font-weight: 600;
+}
+
+.navigation a:hover {
+    color: #71845D;
+}
+
+.header-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-login,
+.btn-register {
+    padding: 11px 20px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-login {
+    background-color: transparent;
+    color: #71845D;
+    border: 1px solid #71845D;
+}
+
+.btn-register {
+    background-color: #71845D;
+    color: white;
+}
+
+
+/* =================================
+   3. BANNIÈRE D'ACCUEIL
+================================= */
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(36, 43, 28, 0.82),
+            rgba(36, 43, 28, 0.25)
+        ),
+        url("https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #E8D8BD;
+}
+
+.hero h2 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h2 span {
+    color: #E8D8BD;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: #71845D;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =================================
+   4. RECHERCHE
+================================= */
+
+.search-section {
+    text-align: center;
+    padding: 65px 7%;
+}
+
+.search-section h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    border: 1px solid #E5E0D6;
+    border-radius: 40px;
+    padding: 7px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.search-box button {
+    background-color: #71845D;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+
+/* =================================
+   5. CATÉGORIES
+================================= */
+
+.categories {
+    padding: 35px 7%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+}
+
+.section-heading p {
+    color: #827D73;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.category-item {
+    background-color: white;
+    border: 1px solid #EEE8DD;
+    border-radius: 15px;
+    padding: 25px 10px;
+    font-size: 27px;
+    transition: 0.3s;
+}
+
+.category-item span {
+    display: block;
+    font-size: 15px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.category-item:hover {
+    background-color: #E8D8BD;
+    transform: translateY(-5px);
+}
+
+
+/* =================================
+   6. RECETTES
+================================= */
+
+.recipes-section {
+    padding: 65px 7%;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-bar select {
+    padding: 12px 15px;
+    border: 1px solid #DED7CA;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* =================================
+   7. SECTION PARTAGE
+================================= */
+
+.share-section {
+    text-align: center;
+    background-color: #E8D8BD;
+    padding: 65px 20px;
+}
+
+.share-section h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.share-section p {
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   8. PIED DE PAGE
+================================= */
+
+.footer {
+    background-color: #71845D;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer .logo {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.footer .logo h2 {
+    color: white;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+/* =================================
+   9. RESPONSIVE - TABLETTES
+================================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .category-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =================================
+   10. RESPONSIVE - TÉLÉPHONES
+================================= */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 18px 5%;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+    .navigation {
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 45px 7%;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .search-section h2,
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .category-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-bar {
+        flex-direction: column;
+    }
+
+    .filter-bar select {
+        width: 100%;
+    }
+
+}
+
+/* CARTES DES RECETTES */
+
+.recipe-card {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.recipe-info {
+    padding: 20px;
+}
+
+.recipe-category {
+    color: #71845D;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.recipe-info h3 {
+    margin: 8px 0 12px;
+    font-size: 19px;
+}
+
+.recipe-details {
+    display: flex;
+    justify-content: space-between;
+    color: #827D73;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.recipe-rating {
+    margin-bottom: 15px;
+}
+
+.favorite-button {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #71845D;
+    border-radius: 25px;
+    background: white;
+    color: #71845D;
+    font-weight: bold;
+}
+
+.favorite-button:hover {
+    background: #71845D;
+    color: white;
+}
+
+

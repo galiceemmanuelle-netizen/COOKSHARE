@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CookShare, une communauté pour découvrir et partager des recettes de cuisine.">
+
+    <title>CookShare - La cuisine se partage</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- EN-TÊTE -->
+    <header class="header">
+
+        <div class="logo">
+            <span>🍃</span>
+            <h1>CookShare</h1>
+        </div>
+
+        <nav class="navigation">
+            <a href="#accueil">Accueil</a>
+            <a href="#recettes">Recettes</a>
+            <a href="#categories">Catégories</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn-login">Connexion</button>
+            <button class="btn-register">S'inscrire</button>
+        </div>
+
+    </header>
+
+
+    <!-- SECTION PRINCIPALE -->
+    <main>
+
+        <section class="hero" id="accueil">
+
+            <div class="hero-content">
+
+                <span class="hero-label">BIENVENUE CHEZ COOKSHARE</span>
+
+                <h2>
+                    La cuisine se partage,
+                    <span>les saveurs nous rassemblent.</span>
+                </h2>
+
+                <p>
+                    Découvre de nouvelles recettes, partage tes créations
+                    et inspire une communauté de passionnés de cuisine.
+                </p>
+
+                <a href="#recettes" class="hero-button">
+                    Découvrir les recettes
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- BARRE DE RECHERCHE -->
+        <section class="search-section">
+
+            <h2>Qu'allons-nous cuisiner aujourd'hui ?</h2>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Rechercher une recette ou un ingrédient..."
+                >
+
+                <button id="searchButton">Rechercher</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÉGORIES -->
+        <section class="categories" id="categories">
+
+            <div class="section-heading">
+                <h2>Explorer les catégories</h2>
+                <p>Découvre les saveurs du monde entier.</p>
+            </div>
+
+            <div class="category-list">
+
+                <button class="category-item" data-category="Entrées">
+                    🥗 <span>Entrées</span>
+                </button>
+
+                <button class="category-item" data-category="Plats">
+                    🍲 <span>Plats</span>
+                </button>
+
+                <button class="category-item" data-category="Desserts">
+                    🍰 <span>Desserts</span>
+                </button>
+
+                <button class="category-item" data-category="Boissons">
+                    🥤 <span>Boissons</span>
+                </button>
+
+                <button class="category-item" data-category="Pâtisseries">
+                    🥐 <span>Pâtisseries</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECETTES -->
+        <section class="recipes-section" id="recettes">
+
+            <div class="section-heading">
+                <h2>Découvre nos recettes</h2>
+                <p>Des idées gourmandes pour toutes les envies.</p>
+            </div>
+
+            <div class="filter-bar">
+
+                <select id="difficultyFilter">
+                    <option value="">Toutes les difficultés</option>
+                    <option value="Facile">Facile</option>
+                    <option value="Moyen">Moyen</option>
+                    <option value="Difficile">Difficile</option>
+                </select>
+
+                <select id="timeFilter">
+                    <option value="">Tous les temps</option>
+                    <option value="30">Moins de 30 minutes</option>
+                    <option value="60">Moins de 60 minutes</option>
+                </select>
+
+            </div>
+
+            <div class="recipe-grid" id="recipeGrid">
+
+                <!-- Les recettes seront ajoutées avec JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- PUBLICATION -->
+        <section class="share-section">
+
+            <h2>Tu as une recette à partager ?</h2>
+
+            <p>
+                Rejoins CookShare et fais découvrir tes créations
+                culinaires à notre communauté.
+            </p>
+
+            <button class="btn-register">
+                Partager une recette
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+
+        <div class="logo">
+            <span>🍃</span>
+            <h2>CookShare</h2>
+        </div>
+
+        <p>La cuisine se partage, les saveurs nous rassemblent.</p>
+
+        <p class="copyright">
+            © 2026 CookShare - Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
